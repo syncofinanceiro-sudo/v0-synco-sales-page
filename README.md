@@ -28,3 +28,7 @@ Continue building your app on:
 2. Deploy your chats from the v0 interface
 3. Changes are automatically pushed to this repository
 4. Vercel deploys the latest version from this repository
+
+# SYNCO Financial
+A financial planning SaaS helping over 500 users
+organize and take control of their personal finances.
